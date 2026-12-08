@@ -17,3 +17,31 @@ Along the way, we also develop tools that make working with artificial intellige
 ---
 
 **Different minds. Complementary talents. Shared ambitions.**
+
+---
+
+<br>
+<br>
+<br>
+
+## Meet our team. Well, sort of.
+
+<br>
+
+![Our Team](./EleganceAudioDesignTeam.svg)
+
+<br>
+
+**The Fixers**  
+Making sure yesterday's bugs don't become tomorrow's features.
+
+**The Runners**  
+An extraordinary tolerance for repetition. Currently negotiating their first coffee break.
+
+**The Auditors**  
+Trust is part of our culture. Verification is part of our workflow.
+
+**The Infrastructure Team**  
+Building the tools for the minds that build our tools.
+
+*Intelligence knows no corporate borders.*
