@@ -1,20 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc">
-<title id="title">Elegance Audio Design – Team structure</title><desc id="desc">Human project direction, AI project lead, Anthropic and OpenAI teams with engineering, design, quality assurance and infrastructure roles, and shared MCP tool development.</desc>
-<style>text{font-family:Arial,Helvetica,sans-serif;fill:#e6edf3;font-size:13px}.head{font-size:16px;font-weight:600}.sub{fill:#9caab9;font-size:12px}.a{fill:#e3a58b;font-weight:600}.o{fill:#78cdb5;font-weight:600}.line{fill:none;stroke:#596675;stroke-width:1.2}.panel{fill:#19212a;stroke:#303b47;stroke-width:1}</style>
-<rect width="760" height="590" rx="12" fill="#10151c"/>
-<rect x="250" y="16" width="260" height="36" rx="5" class="panel"/><text x="380" y="39" text-anchor="middle" class="head">Human Project Direction</text>
-<path d="M380 52V64" class="line"/><rect x="250" y="64" width="260" height="48" rx="5" class="panel"/><text x="380" y="84" text-anchor="middle" class="head">Project Lead</text><text x="380" y="101" text-anchor="middle" class="sub">AI · Claude</text>
-<path d="M380 112V124H194V136 M380 124H566V136" class="line"/>
-<rect x="16" y="136" width="356" height="47" rx="5" fill="#261f1e" stroke="#956851"/><text x="194" y="156" text-anchor="middle" class="head a">Anthropic</text><text x="194" y="173" text-anchor="middle" class="sub">Claude</text>
-<rect x="388" y="136" width="356" height="47" rx="5" fill="#142824" stroke="#438a77"/><text x="566" y="156" text-anchor="middle" class="head o">OpenAI</text><text x="566" y="173" text-anchor="middle" class="sub">ChatGPT &amp; Codex</text>
-<rect x="16" y="191" width="356" height="58" rx="5" class="panel"/><text x="28" y="208" class="a">Core Engineering</text><text x="28" y="226">Audio Engine · Visualization Engineering</text><text x="28" y="241" class="sub">Code Maintenance &amp; Bug Fixes</text>
-<rect x="16" y="255" width="356" height="58" rx="5" class="panel"/><text x="28" y="272" class="a">Host Integration</text><text x="28" y="290">AIMP · MusicBee · VLC 3 / 4 · VST3</text><text x="28" y="305" class="sub">Host-specific Engineering</text>
-<rect x="16" y="319" width="356" height="58" rx="5" class="panel"/><text x="28" y="336" class="a">UI Engineering</text><text x="28" y="354">UI Development · Advanced Graphics</text><text x="28" y="369" class="sub">Settings Integration</text>
-<rect x="16" y="383" width="356" height="58" rx="5" class="panel"/><text x="28" y="400" class="a">Quality Assurance</text><text x="28" y="418">Internal Code Audit</text><text x="28" y="433" class="sub">Endurance &amp; Regression Testing</text>
-<rect x="16" y="447" width="356" height="58" rx="5" class="panel"/><text x="28" y="464" class="a">Systems &amp; Infrastructure</text><text x="28" y="482">System Maintenance · Automation</text><text x="28" y="497" class="sub">Development Support · Test Data Engineering</text>
-<rect x="388" y="191" width="356" height="58" rx="5" class="panel"/><text x="400" y="208" class="o">Product Design</text><text x="400" y="226">UI/UX Design</text><text x="400" y="241" class="sub">Visualization Design</text>
-<rect x="388" y="255" width="356" height="58" rx="5" class="panel"/><text x="400" y="272" class="o">Communications</text><text x="400" y="290">Public Relations · Documentation</text><text x="400" y="305" class="sub">Brand &amp; Product Communication</text>
-<rect x="388" y="319" width="356" height="58" rx="5" class="panel"/><text x="400" y="336" class="o">Code Editorial Review</text><text x="400" y="354">Code Comments · Technical Writing</text><text x="400" y="369" class="sub"></text>
-<rect x="388" y="383" width="356" height="58" rx="5" class="panel"/><text x="400" y="400" class="o">Quality Assurance</text><text x="400" y="418">Independent Code Audit</text><text x="400" y="433" class="sub">Endurance &amp; Regression Testing</text>
-<rect x="388" y="447" width="356" height="58" rx="5" class="panel"/><text x="400" y="464" class="o">Systems &amp; Infrastructure</text><text x="400" y="482">System Maintenance · Automation</text><text x="400" y="497" class="sub">Development Support</text>
-<path d="M194 505V518H566V505 M380 518V529" class="line"/><rect x="16" y="529" width="728" height="47" rx="5" fill="#172735" stroke="#4a7189"/><text x="380" y="548" text-anchor="middle" class="head">AI Tool Development · MCP Engineering</text><text x="380" y="566" text-anchor="middle" class="sub">Cross-platform collaboration · Engineering · Independent Review · Validation</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="779" viewBox="0 0 570 779" role="img" aria-labelledby="title desc">
+<title id="title">Team structure</title><desc id="desc">Human project direction, Claude project lead, Anthropic and OpenAI competencies, shared AI tooling.</desc>
+<rect width="570" height="779" rx="10" fill="#10151c"/>
+<rect x="180" y="14" width="210" height="48" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="285" y="33" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#e6edf3" font-weight="600" text-anchor="middle">Project Direction</text>
+<text x="285" y="50" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a9b5c3" font-weight="400" text-anchor="middle">Human</text>
+<rect x="180" y="86" width="210" height="48" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="285" y="105" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#e6edf3" font-weight="600" text-anchor="middle">Project Lead</text>
+<text x="285" y="122" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a9b5c3" font-weight="400" text-anchor="middle">Claude</text>
+<path d="M285 62V86 M285 134V150H144V166 M285 150H426V166" fill="none" stroke="#667585" stroke-width="1.2"/>
+<rect x="12" y="166" width="264" height="49" rx="5" fill="#261f1e" stroke="#956851"/>
+<text x="144" y="186" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#e4a68d" font-weight="600" text-anchor="middle">Anthropic</text>
+<text x="144" y="203" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c0cbd6" font-weight="400" text-anchor="middle">Claude</text>
+<rect x="294" y="166" width="264" height="49" rx="5" fill="#172837" stroke="#417ca8"/>
+<text x="426" y="186" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#86bfe9" font-weight="600" text-anchor="middle">OpenAI</text>
+<text x="426" y="203" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c0cbd6" font-weight="400" text-anchor="middle">ChatGPT &amp; Codex</text>
+<rect x="12" y="229" width="264" height="125" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="24" y="249" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#e4a68d" font-weight="600" text-anchor="start">Core Engineering</text>
+<text x="24" y="269" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Core Software Engineering</text>
+<text x="24" y="286" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Audio &amp; Synchronization</text>
+<text x="24" y="303" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Visualization Engineering</text>
+<text x="24" y="320" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Upstream Engineering</text>
+<text x="24" y="337" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Feature Development</text>
+<rect x="294" y="229" width="264" height="125" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="306" y="249" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#86bfe9" font-weight="600" text-anchor="start">Design &amp; Communications</text>
+<text x="306" y="269" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">UI/UX Design</text>
+<text x="306" y="286" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Visualization Design</text>
+<text x="306" y="303" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Color Design</text>
+<text x="306" y="320" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Public Relations</text>
+<text x="306" y="337" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Technical Documentation</text>
+<rect x="12" y="364" width="264" height="107" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="24" y="384" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#e4a68d" font-weight="600" text-anchor="start">Product Engineering</text>
+<text x="24" y="404" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Host Integration</text>
+<text x="24" y="421" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Settings Development</text>
+<text x="24" y="438" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Advanced Graphics</text>
+<text x="24" y="455" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">UI Integration</text>
+<rect x="294" y="364" width="264" height="107" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="306" y="384" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#86bfe9" font-weight="600" text-anchor="start">Technical Review</text>
+<text x="306" y="404" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Independent Code Auditing</text>
+<text x="306" y="421" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Code Editorial Review</text>
+<text x="306" y="438" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Software Testing</text>
+<text x="306" y="455" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Regression Testing</text>
+<rect x="12" y="481" width="264" height="107" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="24" y="501" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#e4a68d" font-weight="600" text-anchor="start">Quality Assurance</text>
+<text x="24" y="521" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Internal Code Auditing</text>
+<text x="24" y="538" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Functional Testing</text>
+<text x="24" y="555" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Regression Testing</text>
+<text x="24" y="572" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Test Data Engineering</text>
+<rect x="294" y="481" width="264" height="107" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="306" y="501" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#86bfe9" font-weight="600" text-anchor="start">AI Tool Engineering</text>
+<text x="306" y="521" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">MCP Development</text>
+<text x="306" y="538" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Desktop Automation</text>
+<text x="306" y="555" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Display Management</text>
+<text x="306" y="572" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Cross-System Integration</text>
+<rect x="12" y="598" width="264" height="71" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="24" y="618" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#e4a68d" font-weight="600" text-anchor="start">Systems &amp; Infrastructure</text>
+<text x="24" y="638" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">System Administration</text>
+<text x="24" y="655" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Development Automation</text>
+<rect x="294" y="598" width="264" height="71" rx="5" fill="#19212a" stroke="#303b47"/>
+<text x="306" y="618" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#86bfe9" font-weight="600" text-anchor="start">Systems &amp; Infrastructure</text>
+<text x="306" y="638" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">System Administration</text>
+<text x="306" y="655" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Development Automation</text>
+<path d="M144 669V685H426V669 M285 685V701" fill="none" stroke="#667585" stroke-width="1.2"/>
+<rect x="12" y="701" width="546" height="66" rx="5" fill="#172735" stroke="#4a7189"/>
+<text x="285" y="720" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#a4c9e6" font-weight="600" text-anchor="middle">Joint Research &amp; Development</text>
+<text x="285" y="739" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="middle">AI Tooling · MCP Engineering</text>
+<text x="285" y="756" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#a9b5c3" font-weight="400" text-anchor="middle">Development · Cross-Provider Review · Validation</text>
+</svg>
