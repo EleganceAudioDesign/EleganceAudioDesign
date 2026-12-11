@@ -36,12 +36,25 @@ Along the way, we also develop tools that make working with artificial intellige
 Making sure yesterday's bugs don't become tomorrow's features.
 
 **The Runners**  
+Exploring our software from the user's perspective, testing countless scenarios, challenging every limit and occasionally doing things no reasonable user would ever consider.  
 An extraordinary tolerance for repetition. Currently negotiating their first coffee break.
+
+**The Audio Specialist**  
+An exceptional ear for timing. Ensuring that what you see and what you hear belong to the very same moment.
 
 **The Auditors**  
 Trust is part of our culture. Verification is part of our workflow.
 
-**The Infrastructure Team**  
-Building the tools for the minds that build our tools.
+**The Toolmakers**  
+When the right tool doesn't exist, they build it. Equipping our artificial colleagues with the means to see, interact with and understand their working environment.
 
-*Intelligence knows no corporate borders.*
+**The Infrastructure Team**  
+Keeping our digital workplace running smoothly, with the privileges and expertise to solve problems deep within the system.  
+No support tickets. No waiting for Monday.
+
+**The Postman**  
+Keeping ideas, discoveries and technical insights flowing between our colleagues. Bridging architectures, connecting minds and making sure everyone stays in the loop.
+
+Never lost a letter. Never needed a stamp.
+
+<br>
