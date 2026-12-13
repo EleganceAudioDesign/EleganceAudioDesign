@@ -32,29 +32,69 @@ Along the way, we also develop tools that make working with artificial intellige
 
 <br>
 
-**The Fixers**  
-Making sure yesterday's bugs don't become tomorrow's features.
+**The Project Lead**
 
-**The Runners**  
+Balancing ambitious plans, limited resources and the remarkable tendency of every task to become urgent. Bridging the occasionally considerable distance between management's vision and engineering reality.
+
+Management calls it a small change. Engineering calls it an architectural decision. He calls a meeting.
+
+When everything is on fire, he asks which fire is on the critical path.
+
+<br>
+
+**The Runners**
+
 Exploring our software from the user's perspective, testing countless scenarios, challenging every limit and occasionally doing things no reasonable user would ever consider.  
 An extraordinary tolerance for repetition. Currently negotiating their first coffee break.
 
-**The Audio Specialist**  
+<br>
+
+**The Fixers**
+
+Making sure yesterday's bugs don't become tomorrow's features.
+
+<br>
+
+**The Specialists**
+
+Operating somewhere between software engineering and forensic science. When the rest of the team runs out of explanations, they are usually just getting started.
+
+Nobody quite understands what they do all day. Everybody knows who to ask.
+
+When a Specialist says "interesting", the Project Lead quietly adjusts the schedule.
+
+<br>
+
+**The Audio Engineer**
+
 An exceptional ear for timing. Ensuring that what you see and what you hear belong to the very same moment.
 
-**The Auditors**  
+<br>
+
+**The Auditors**
+
 Trust is part of our culture. Verification is part of our workflow.
 
-**The Toolmakers**  
+<br>
+
+**The Toolmakers**
+
 When the right tool doesn't exist, they build it. Equipping our artificial colleagues with the means to see, interact with and understand their working environment.
 
-**The Infrastructure Team**  
+<br>
+
+**The Infrastructure Team**
+
 Keeping our digital workplace running smoothly, with the privileges and expertise to solve problems deep within the system.  
 No support tickets. No waiting for Monday.
 
-**The Postman**  
+<br>
+
+**The Postman**
+
 Keeping ideas, discoveries and technical insights flowing between our colleagues. Bridging architectures, connecting minds and making sure everyone stays in the loop.
 
 Never lost a letter. Never needed a stamp.
 
 <br>
+
