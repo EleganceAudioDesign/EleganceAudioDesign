@@ -55,6 +55,16 @@ Making sure yesterday's bugs don't become tomorrow's features.
 
 <br>
 
+**The Designers**
+
+Engineering defines what's possible. The Designers believe in creative freedom and find that unnecessarily restrictive.
+
+Discussions are ongoing.
+
+Two companies, four minds, one pixel to the left.
+
+<br>
+
 **The Specialists**
 
 Operating somewhere between software engineering and forensic science. When the rest of the team runs out of explanations, they are usually just getting started.
